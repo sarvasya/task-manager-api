@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Task Manager</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="hero">
+
+        <div>
+            <h1>📝 Task Manager</h1>
+            <p>Organize your work. Stay productive.</p>
+        </div>
+
+    </header>
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <span>Total Tasks</span>
+
+            <h2 id="total-count">0</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>Completed</span>
+
+            <h2 id="completed-count">0</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>Pending</span>
+
+            <h2 id="pending-count">0</h2>
+
+        </div>
+
+    </section>
+
+    <main class="window">
+
+        <div id="status" class="status" hidden></div>
+
+        <form id="task-form" class="input-row">
+
+            <input
+                id="task-input"
+                type="text"
+                maxlength="120"
+                autocomplete="off"
+                placeholder="What needs to be done today?"
+                required
+            >
+
+            <button class="add-btn" type="submit">
+
+                Add
+
+            </button>
+
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+
+        <div id="empty-state" class="empty-state" hidden>
+
+            <div class="empty-icon">
+
+                📝
+
+            </div>
+
+            <h3>No tasks yet</h3>
+
+            <p>Create your first task to get started.</p>
+
+        </div>
+
+        <div class="summary-row">
+
+            <span id="summary-text"></span>
+
+            <button
+                id="clear-completed"
+                class="ghost-btn"
+                type="button"
+                hidden>
+
+                Clear Completed
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
